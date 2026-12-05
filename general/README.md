@@ -15,3 +15,4 @@
   sudo mv change-git-commits-email.sh /usr/local/bin/change-git-commits-email
   ```
 - [Kubernetese](./k8s.md).
+- [Extract images from Instagram exported HTML file](./extract-images-from-instagram-exported-html-file.py).
