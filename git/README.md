@@ -1,3 +1,9 @@
+# Merge a Branch into `main`
+
+```bash
+git switch main && git merge --ff-only branchName
+```
+
 # Saving Git Diffs to a File
 
 ```shell
